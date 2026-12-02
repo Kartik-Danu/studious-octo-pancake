@@ -1,0 +1,19 @@
+
+
+footer {
+    padding: 10px;
+    text-align: left;
+    font-size: 12px;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+  }
+  
+  green {
+    background-color:#317000;
+  }
+  
+  gray {
+    background-color: #313131;
+  }
