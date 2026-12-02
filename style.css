@@ -1,0 +1,47 @@
+
+body {
+  background-color: #291b30;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0;
+  padding: 2;
+}
+
+a {
+  color: #24190f;
+  background-color: #fff;
+  padding: 8px;
+  border-radius: 3px;
+}
+
+a:hover {
+  color: #ffffff;
+  background-color: #000000;
+  padding: 10px;
+  border-radius: 5px;
+  text-decoration: bold;
+}
+
+a:visited {
+  color: #24190f;
+  background-color: #fff;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+
+
+
+footer {
+  background-color: #24190f;
+  color: #fff;
+  padding: 10px;
+  text-align: left;
+  font-size: 12px;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+}
